@@ -1,4 +1,5 @@
 <img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/f7914b59-6a81-4f1b-9f4a-973f030de0f9" />
+<img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/5b290d81-d5d1-40f9-b561-e4636c19c249" />
 
 # TV Guide RAG Bot
 
