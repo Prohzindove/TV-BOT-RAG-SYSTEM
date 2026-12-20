@@ -39,7 +39,7 @@ Questions about airtimes refer to the week covered by the dataset.
 
 ## Web App
 
-[Open the TV Guide Bot](https://tv-guide-chat-bot-7474651591713949.aws.databricksapps.com)
+https://tv-guide-chat-bot-7474651591713949.aws.databricksapps.com/ 
 
 ## Limitations
 
