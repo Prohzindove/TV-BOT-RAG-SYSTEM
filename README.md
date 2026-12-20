@@ -1,7 +1,5 @@
 <img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/f7914b59-6a81-4f1b-9f4a-973f030de0f9" />
 
-# TV Guide RAG Bot
-
 The TV Guide RAG Bot is a question-answering assistant that helps viewers find programmes, check channel numbers and airing times, and get recommendations from a one-week TV guide. It uses retrieval-augmented generation (RAG) to find relevant programme listings before generating an answer.
 
 ## How It Works
